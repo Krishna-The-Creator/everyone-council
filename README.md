@@ -19,8 +19,8 @@ You get a decision with confidence, the evidence behind it, the strongest dissen
 
 ## Sample answers
 
-- [Small question, Telugu: no council needed](examples/telugu-small-question.md)
-- [Big decision, Telugu: should I quit?](examples/telugu-job-decision.md)
+- [Small question: no council needed](examples/small-question.md)
+- [Big decision: should I quit?](examples/job-decision.md)
 
 ## Use it with any AI
 
