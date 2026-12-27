@@ -19,7 +19,7 @@ You get a decision with confidence, the evidence behind it, the strongest dissen
 
 Claude Code:
 
-    git clone <this repo> everyone-council
+    git clone https://github.com/Krishna-The-Creator/everyone-council.git
     mkdir -p ~/.claude/skills
     cp -r everyone-council/skills/everyone-council ~/.claude/skills/
 
