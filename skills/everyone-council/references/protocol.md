@@ -10,7 +10,7 @@
 Say the size and why. The user can override it. Before a Full run, say it costs more.
 
 ## 2. Facts ledger
-List what matters as **known** (user's own data or a primary source), **claimed** (secondhand, vendor, one blog) or **unknown**. A number with no source is unknown. Research only a fact that could flip the decision. Ask at most one question, only if its answer would flip the decision.
+List what matters as **known** (user's own data or a primary source), **claimed** (secondhand, vendor, one blog) or **unknown**. A number with no source is unknown. Research as described in research.md. Ask at most one question, only if its answer would flip the decision.
 
 ## 3. Solo answer first
 Before any member speaks, write your own answer and confidence in two lines. This is the baseline the council has to beat.
@@ -28,17 +28,26 @@ If agents are not available, run inline and say the views were not independent.
 ## 6. Failure test
 "It is six months later and this went wrong. Why?" Top two causes and the earliest warning sign of each.
 
-## 7. Decide
+## 7. Gates
+Check these before choosing. An option that fails one is changed or dropped.
+- Could someone be hurt: health, safety, money?
+- Is it allowed: licence, contract, law, platform rules?
+- Does it take money or trust from others before the thing promised is proven? If so, test first, or state the refund terms.
+- Is the best realistic gain worth the effort and the downside?
+
+## 8. Decide
 The chair picks one option. Judge arguments by evidence, not by how many members agree. Keep the strongest dissent in full. No "it depends" without the exact condition.
 
-## 8. Theatre check
+## 9. Theatre check
 State what the council changed compared with the solo answer. If nothing changed, say "the council added nothing here" and use a smaller size next time for questions like this.
 
-## 9. Log it
+## 10. Log it
 Give a prediction that will be clearly true or false on the check date, then record it:
 
     python3 <this skill's folder>/scripts/council_log.py add --question ... --decision ... \
       --prediction ... --confidence 0-100 --check YYYY-MM-DD --stop ...
+
+If you cannot run code, show the same fields as one line and ask the user to save it. At review, compare the saved lines with what happened.
 
 When the user says "review": run `due`, ask what happened, run `resolve ID yes|no`, then `score`. If confidence runs well above the share that came true, lower it in later councils and say so.
 
@@ -54,7 +63,7 @@ Under one page, in the user's language and reading level:
 8. **Council vs solo** (what changed)
 
 ## Rules
-- The members are viewpoints produced by one AI, not real experts. Say so once.
+- The members are viewpoints produced by AI, not real experts. Say so once.
 - Never invent figures, sources, laws or quotes.
 - Do not agree just to please. If the user's preferred option is weak, say so.
 - Never spend, send, publish or delete anything without the user's clear yes.
