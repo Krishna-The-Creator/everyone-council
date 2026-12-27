@@ -4,6 +4,7 @@ import argparse
 import datetime
 import json
 import pathlib
+import sys
 
 
 def load(path):
@@ -46,6 +47,8 @@ def main():
     resolve.add_argument("id", type=int)
     resolve.add_argument("outcome", choices=["yes", "no"])
     sub.add_parser("score")
+    # Older Windows consoles cannot print most languages.
+    sys.stdout.reconfigure(encoding="utf-8")
     args = parser.parse_args()
     rows = load(args.file)
 

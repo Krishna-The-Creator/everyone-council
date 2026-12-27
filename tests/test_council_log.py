@@ -62,6 +62,17 @@ class CouncilLogTest(unittest.TestCase):
         self.run_log("resolve", "1", "yes")
         self.assertNotEqual(self.run_log("resolve", "1", "no").returncode, 0)
 
+    def test_non_english_text_on_a_legacy_console(self):
+        env = dict(os.environ, PYTHONIOENCODING="cp1252")
+        base = [sys.executable, str(SCRIPT), "--file", self.log]
+        text = "\u0c05\u0c2e\u0c4d\u0c2e\u0c15\u0c3e\u0c32\u0c41 \u2265 3"
+        subprocess.run(base + ["add", "--question", text, "--decision", text, "--prediction", text,
+                               "--confidence", "50", "--check", "2030-01-01", "--stop", text],
+                       env=env, check=True, capture_output=True)
+        result = subprocess.run(base + ["due", "--today", "2030-01-02"], env=env, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr.decode("utf-8", "replace"))
+        self.assertIn(text, result.stdout.decode("utf-8"))
+
     def test_score_with_nothing_resolved(self):
         self.assertIn("resolved: 0", self.run_log("score").stdout)
 

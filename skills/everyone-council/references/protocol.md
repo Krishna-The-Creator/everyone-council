@@ -9,6 +9,8 @@
 
 Say the size and why. The user can override it. Before a Full run, say it costs more.
 
+Read global.md first: it covers language, country, values and safety.
+
 ## 2. Facts ledger
 List what matters as **known** (user's own data or a primary source), **claimed** (secondhand, vendor, one blog) or **unknown**. A number with no source is unknown. Research as described in research.md. Ask at most one question, only if its answer would flip the decision.
 

@@ -17,7 +17,7 @@ class PortableTest(unittest.TestCase):
     def test_every_referenced_file_exists(self):
         skill = next((ROOT / "skills").iterdir())
         for doc in skill.rglob("*.md"):
-            for ref in re.findall(r"\b(?:references/)?(protocol|research|members)\.md", doc.read_text(encoding="utf-8")):
+            for ref in re.findall(r"\b(?:references/)?(protocol|research|members|global)\.md", doc.read_text(encoding="utf-8")):
                 self.assertTrue((skill / "references" / f"{ref}.md").is_file(), f"{doc.name} -> {ref}.md")
 
 

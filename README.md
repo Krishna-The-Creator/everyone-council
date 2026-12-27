@@ -42,6 +42,12 @@ What depends on the tool: separate members need one that can start sub-agents, r
 
 Optional: keep facts about yourself in `~/.council/me.md`. It stays on your computer.
 
+## For users anywhere
+
+It answers in your language, asks your country before quoting a rule, does not assume you decide alone, and searches local official sources. See [global.md](skills/everyone-council/references/global.md).
+
+AI is often less accurate and less safe outside English ([one evaluation](https://arxiv.org/html/2610.20221v1)), and advice can lean toward individual choice ([audit](https://arxiv.org/pdf/2604.22153)). Both are preprints. The rules here are meant to reduce this; they have not been tested to show they do. Native-speaker corrections are welcome.
+
 ## Why it is built this way
 
 Debate between copies of one model often does not beat that model checking itself, and costs more tokens (for example [arXiv 2605.00914](https://arxiv.org/html/2605.00914v1), a preprint on small models). So this skill keeps views independent, compares against a solo answer and tracks outcomes.
@@ -63,5 +69,7 @@ If you want different model families to disagree, use one of the multi-model pro
 ## Test
 
     python3 -m unittest discover -s tests
+
+On Windows, use `python` in place of `python3`.
 
 Behaviour cases to check by hand after changes: `evals/cases.md`.
