@@ -17,6 +17,11 @@ You get a decision with confidence, the evidence behind it, the strongest dissen
 - **Sized to the risk.** Easy questions get no council.
 - **It keeps score.** Every decision carries a prediction. `review` compares them with what happened and reports a Brier score.
 
+## Sample answers
+
+- [Small question, Telugu: no council needed](examples/telugu-small-question.md)
+- [Big decision, Telugu: should I quit?](examples/telugu-job-decision.md)
+
 ## Use it with any AI
 
 **Any chat AI** (ChatGPT, Gemini, Claude and others): paste [PROMPT.md](PROMPT.md) into the chat, then type `council <your question>`.
